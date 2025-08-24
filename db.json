@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "fbb0",
+      "department": "Account",
+      "name": "Anjali sriwastwa",
+      "mobile": "98182445450",
+      "email": "anjalisriwastwa@gmail.com",
+      "gender": "Female",
+      "doj": "2025-08-26",
+      "city": "Hathua",
+      "salary": "2329788",
+      "address": "A-64, Gazipur Village\nNear durga mandir Noida sector 125",
+      "status": true
+    }
+  ]
+}
